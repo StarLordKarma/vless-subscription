@@ -35,11 +35,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "74.117.196.16",
-          "port": 443,
+          "address": "142.214.215.218",
+          "port": 52014,
           "users": [
             {
-              "id": "eef43495-8a07-4858-a1d1-af82ab54bcdd",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -51,10 +51,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "us.videotools.media",
-        "fingerprint": "qq",
-        "publicKey": "8RJ6b9SIX5yXw5SWFh1v_KiBlQtlcVnj5DZMy_F7Xzs",
-        "shortId": "5e6da6f1fef0fe35",
+        "serverName": "cloudflare.com",
+        "fingerprint": "chrome",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "shortId": "d4b7e8c1a9f2b3e5",
         "spiderX": ""
       }
     }
