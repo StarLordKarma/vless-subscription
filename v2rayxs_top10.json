@@ -1,31 +1,29 @@
 [
   {
-    "tag": "AUTO-01-Netherlands",
+    "tag": "AUTO-01-USA",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "48.103.126.9",
+          "address": "us.tofreedom.ru",
           "port": 443,
           "users": [
             {
-              "id": "231feefb-a936-42f1-8d30-1fe424a7fb2c",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "ce09950f-f260-552f-bad7-ce447067738a",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "wavecove.net",
-        "fingerprint": "qq",
-        "publicKey": "-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8",
-        "shortId": "d9b3397494a1eece",
-        "spiderX": ""
+      "network": "ws",
+      "security": "tls",
+      "wsSettings": {
+        "path": "/lv-ws",
+        "headers": {
+          "Host": "us.tofreedom.ru"
+        }
       }
     }
   },
