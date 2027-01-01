@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "grimness-backlogs.cdn-content.com",
+          "address": "bounded-crammed.video-streams.org",
           "port": 443,
           "users": [
             {
-              "id": "f1646667-a135-4246-9a9a-de0c53b0dc8d",
+              "id": "5db320bf-0092-4871-9062-83f5cd00cbe4",
               "encryption": "none"
             }
           ]
@@ -22,7 +22,7 @@
       "wsSettings": {
         "path": "/ws",
         "headers": {
-          "Host": "grimness-backlogs.cdn-content.com"
+          "Host": "bounded-crammed.video-streams.org"
         }
       }
     }
@@ -33,11 +33,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "ghosts-spasm.quick-cdn.net",
+          "address": "piracy-android.video-streams.org",
           "port": 443,
           "users": [
             {
-              "id": "35c9c797-cc6c-42b0-8120-4d29999c51d0",
+              "id": "abd924f4-132d-4ad3-ac2a-3aa01b8e5923",
               "encryption": "none"
             }
           ]
@@ -50,7 +50,7 @@
       "wsSettings": {
         "path": "/ws",
         "headers": {
-          "Host": "ghosts-spasm.quick-cdn.net"
+          "Host": "piracy-android.video-streams.org"
         }
       }
     }
@@ -61,39 +61,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "wryly-messiest.video-streams.org",
-          "port": 443,
-          "users": [
-            {
-              "id": "03548fbd-70f9-43a8-827f-3a94424e26a2",
-              "encryption": "none"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "ws",
-      "security": "tls",
-      "wsSettings": {
-        "path": "/ws",
-        "headers": {
-          "Host": "wryly-messiest.video-streams.org"
-        }
-      }
-    }
-  },
-  {
-    "tag": "AUTO-04-USA",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
           "address": "minimize-evenness.cdn-content.com",
           "port": 443,
           "users": [
             {
-              "id": "9b733a43-cf91-4ba0-bd76-6ca8b42e827a",
+              "id": "daed3ca3-6b04-44e3-bd55-a9995e88d70b",
               "encryption": "none"
             }
           ]
@@ -112,16 +84,16 @@
     }
   },
   {
-    "tag": "AUTO-05-USA",
+    "tag": "AUTO-04-USA",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "adheres-scruple.quick-cdn.net",
+          "address": "grimness-backlogs.cdn-content.com",
           "port": 443,
           "users": [
             {
-              "id": "11f654d8-8ee6-4663-8fc6-26f2a128b519",
+              "id": "7ca746f8-4b6d-48f6-a344-aff7bf836388",
               "encryption": "none"
             }
           ]
@@ -134,7 +106,35 @@
       "wsSettings": {
         "path": "/ws",
         "headers": {
-          "Host": "adheres-scruple.quick-cdn.net"
+          "Host": "grimness-backlogs.cdn-content.com"
+        }
+      }
+    }
+  },
+  {
+    "tag": "AUTO-05-USA",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "anecdotal-part.video-streams.org",
+          "port": 443,
+          "users": [
+            {
+              "id": "5f8a578b-f5c0-46aa-b580-36c6ee616978",
+              "encryption": "none"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "wsSettings": {
+        "path": "/ws",
+        "headers": {
+          "Host": "anecdotal-part.video-streams.org"
         }
       }
     }
@@ -145,11 +145,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "sparkling-gadabout.quick-cdn.net",
+          "address": "ghosts-spasm.quick-cdn.net",
           "port": 443,
           "users": [
             {
-              "id": "55c7403a-84a7-4de3-b23c-f0e4bc47ff33",
+              "id": "11e6c528-434f-4b15-83b3-40a46237ea13",
               "encryption": "none"
             }
           ]
@@ -162,7 +162,7 @@
       "wsSettings": {
         "path": "/ws",
         "headers": {
-          "Host": "sparkling-gadabout.quick-cdn.net"
+          "Host": "ghosts-spasm.quick-cdn.net"
         }
       }
     }
@@ -173,11 +173,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "198.44.49.11",
+          "address": "imaginary-warren.video-streams.org",
           "port": 443,
           "users": [
             {
-              "id": "831a174d-ff2d-493a-80ac-2ae2f7816691",
+              "id": "90e2a611-00c9-48b5-b101-7e0fc7a77438",
               "encryption": "none"
             }
           ]
@@ -185,14 +185,13 @@
       ]
     },
     "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.apple.com",
-        "fingerprint": "chrome",
-        "publicKey": "Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg",
-        "shortId": "ab32f78f",
-        "spiderX": ""
+      "network": "ws",
+      "security": "tls",
+      "wsSettings": {
+        "path": "/ws",
+        "headers": {
+          "Host": "imaginary-warren.video-streams.org"
+        }
       }
     }
   },
@@ -206,7 +205,7 @@
           "port": 443,
           "users": [
             {
-              "id": "5e8b148b-8b87-45ab-a14a-154b305a9b7f",
+              "id": "59eb24db-e2ed-480d-8d3b-59df746984f6",
               "encryption": "none"
             }
           ]
@@ -230,35 +229,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "fearfully-tilt.cdn-content.com",
-          "port": 443,
-          "users": [
-            {
-              "id": "3aea3e88-351d-407c-8166-c3522c543521",
-              "encryption": "none"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "ws",
-      "security": "tls",
-      "wsSettings": {
-        "path": "/ws",
-        "headers": {
-          "Host": "fearfully-tilt.cdn-content.com"
-        }
-      }
-    }
-  },
-  {
-    "tag": "AUTO-10-USA",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "142.214.215.218",
+          "address": "173.232.186.7",
           "port": 52014,
           "users": [
             {
@@ -278,6 +249,36 @@
         "fingerprint": "chrome",
         "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
         "shortId": "d4b7e8c1a9f2b3e5",
+        "spiderX": ""
+      }
+    }
+  },
+  {
+    "tag": "AUTO-10-USA",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "45.144.112.55",
+          "port": 443,
+          "users": [
+            {
+              "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "yahoo.com",
+        "fingerprint": "firefox",
+        "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+        "shortId": "c39cc7310a",
         "spiderX": ""
       }
     }
